@@ -1,11 +1,11 @@
 {
   "environment": "demo",
-  "generatedAt": "2026-11-28T08:01:42Z",
+  "generatedAt": "2026-11-29T08:01:59Z",
   "summary": {
-    "total": 44,
+    "total": 47,
     "internal": 1,
-    "external": 43,
-    "withCatalog": 37
+    "external": 46,
+    "withCatalog": 31
   },
   "organizations": [
     {
@@ -482,7 +482,7 @@
       "contractNumber": "31eff04e50664787b2502abdc4f45464",
       "effectiveDate": "2026-11-24T00:00:00+00:00",
       "expiryDate": "2026-11-28T00:00:00+00:00",
-      "hasCatalog": true
+      "hasCatalog": false
     },
     {
       "tenant": "3e24a28b-fd64-47c3-8ec5-6ea3df935a6a",
@@ -538,7 +538,7 @@
       "contractNumber": "6413eedf1d9649708496373adc0cbbbb",
       "effectiveDate": "2026-11-26T00:00:00+00:00",
       "expiryDate": "2026-11-28T00:00:00+00:00",
-      "hasCatalog": true
+      "hasCatalog": false
     },
     {
       "tenant": "3176e52f-558f-4357-b6d8-f4a2ce7991bc",
@@ -552,7 +552,7 @@
       "contractNumber": "a46026f3725b4740ab2fa13875ef2321",
       "effectiveDate": "2026-11-26T00:00:00+00:00",
       "expiryDate": "2026-11-28T00:00:00+00:00",
-      "hasCatalog": true
+      "hasCatalog": false
     },
     {
       "tenant": "f224065a-2d77-49a9-91ee-5cd7b3d909ac",
@@ -566,7 +566,7 @@
       "contractNumber": "85a5fdd66dec4fb7867fa04181a548bb",
       "effectiveDate": "2026-11-26T00:00:00+00:00",
       "expiryDate": "2026-11-28T00:00:00+00:00",
-      "hasCatalog": true
+      "hasCatalog": false
     },
     {
       "tenant": "29c9eb64-2c0c-4b59-8f5c-7ffca1bf0fb8",
@@ -580,7 +580,7 @@
       "contractNumber": "61356d8e1b54427e905d90892a104047",
       "effectiveDate": "2026-11-26T00:00:00+00:00",
       "expiryDate": "2026-11-28T00:00:00+00:00",
-      "hasCatalog": true
+      "hasCatalog": false
     },
     {
       "tenant": "9b0d8634-7bae-4385-bbb1-f3faf03d1468",
@@ -594,7 +594,7 @@
       "contractNumber": "0e79676ce504429ab4f24ecbbfaafbd6",
       "effectiveDate": "2026-11-26T00:00:00+00:00",
       "expiryDate": "2026-11-28T00:00:00+00:00",
-      "hasCatalog": true
+      "hasCatalog": false
     },
     {
       "tenant": "28e6a3e7-6b61-4e18-81a0-bbd884ce6e69",
@@ -608,7 +608,7 @@
       "contractNumber": "0bca894e0fa04840b7ac09d23bccc195",
       "effectiveDate": "2026-11-26T00:00:00+00:00",
       "expiryDate": "2026-11-28T00:00:00+00:00",
-      "hasCatalog": true
+      "hasCatalog": false
     },
     {
       "tenant": "59f1651f-15ba-4b95-803d-7b5b09ac0c0e",
@@ -622,6 +622,48 @@
       "contractNumber": "1650088f08264bc8ad30ca062009c618",
       "effectiveDate": "2026-11-26T00:00:00+00:00",
       "expiryDate": "2026-11-28T00:00:00+00:00",
+      "hasCatalog": false
+    },
+    {
+      "tenant": "1cc63782-f95c-424d-b5f8-dd034a2bcc62",
+      "region_id": "centralus",
+      "cluster_index": "001",
+      "name": "BB09-PrivEsc-Test-c95df7a9",
+      "type": "External",
+      "ownerName": "engineer_12 Demouser",
+      "ownerEmail": "engineer_12.bugbounty09@demo.com",
+      "ownerDomain": "demo.com",
+      "contractNumber": "2c94d9844af044b18355d709696d86f3",
+      "effectiveDate": "2026-10-03T00:00:00+00:00",
+      "expiryDate": "2027-10-03T00:00:00+00:00",
+      "hasCatalog": true
+    },
+    {
+      "tenant": "147150db-b3d6-45b9-bc6a-fb2ce2b475d0",
+      "region_id": "centralus",
+      "cluster_index": "001",
+      "name": "BB09-Repro-a71105ca",
+      "type": "External",
+      "ownerName": "engineer_12 Demouser",
+      "ownerEmail": "engineer_12.bugbounty09@demo.com",
+      "ownerDomain": "demo.com",
+      "contractNumber": "fd28cf9748604d57aab3c6d35fe58a40",
+      "effectiveDate": "2026-10-03T00:00:00+00:00",
+      "expiryDate": "2027-10-03T00:00:00+00:00",
+      "hasCatalog": false
+    },
+    {
+      "tenant": "40680c2e-4fc9-4c6e-8936-c206d4b254f1",
+      "region_id": "centralus",
+      "cluster_index": "001",
+      "name": "BB09SecurityTest",
+      "type": "External",
+      "ownerName": "engineer_12 Demouser",
+      "ownerEmail": "engineer_12.bugbounty09@demo.com",
+      "ownerDomain": "demo.com",
+      "contractNumber": "18d7372055a845118d0f250a7c550505",
+      "effectiveDate": "2026-10-03T00:00:00+00:00",
+      "expiryDate": "2027-10-03T00:00:00+00:00",
       "hasCatalog": true
     }
   ]
