@@ -1,11 +1,11 @@
 {
   "environment": "demo",
-  "generatedAt": "2026-12-03T08:02:21Z",
+  "generatedAt": "2026-12-04T08:03:21Z",
   "summary": {
-    "total": 43,
+    "total": 46,
     "internal": 1,
-    "external": 42,
-    "withCatalog": 35
+    "external": 45,
+    "withCatalog": 37
   },
   "organizations": [
     {
@@ -454,7 +454,7 @@
       "contractNumber": "e2179add00f4497699a42d66a86cad60",
       "effectiveDate": "2026-11-29T00:00:00+00:00",
       "expiryDate": "2026-12-03T00:00:00+00:00",
-      "hasCatalog": true
+      "hasCatalog": false
     },
     {
       "tenant": "95cf9347-1ca0-4d65-b00d-c3d9a6aab3fa",
@@ -608,6 +608,48 @@
       "contractNumber": "6c831cf07a1547a4b1b735c764625a87",
       "effectiveDate": "2026-12-03T00:00:00+00:00",
       "expiryDate": "2026-12-05T00:00:00+00:00",
+      "hasCatalog": true
+    },
+    {
+      "tenant": "6d69ba3b-1bd3-44b8-97d1-38e75680e9ad",
+      "region_id": "centralus",
+      "cluster_index": "001",
+      "name": "Demo Organization labtest05",
+      "type": "External",
+      "ownerName": "Owner Demouser",
+      "ownerEmail": "owner.labtest05@demo.com",
+      "ownerDomain": "demo.com",
+      "contractNumber": "bc49c95c32cd4418ae788edd2c78a5eb",
+      "effectiveDate": "2026-12-03T00:00:00+00:00",
+      "expiryDate": "2026-12-05T00:00:00+00:00",
+      "hasCatalog": true
+    },
+    {
+      "tenant": "858d9b1b-70cb-4451-b9d2-12b7b4970400",
+      "region_id": "centralus",
+      "cluster_index": "001",
+      "name": "Demo Organization labtest06",
+      "type": "External",
+      "ownerName": "Owner Demouser",
+      "ownerEmail": "owner.labtest06@demo.com",
+      "ownerDomain": "demo.com",
+      "contractNumber": "7162d0b136084bf3ab7349e77cfa3914",
+      "effectiveDate": "2026-12-03T00:00:00+00:00",
+      "expiryDate": "2026-12-05T00:00:00+00:00",
+      "hasCatalog": true
+    },
+    {
+      "tenant": "bf03be66-0e18-4b3d-9a36-6b18ad9eea62",
+      "region_id": "centralus",
+      "cluster_index": "001",
+      "name": "Demo Organization r210097-o1",
+      "type": "External",
+      "ownerName": "Owner Demouser",
+      "ownerEmail": "owner.r210097-o1@demo.com",
+      "ownerDomain": "demo.com",
+      "contractNumber": "39af44a6bc004eae839aea85708e7a4b",
+      "effectiveDate": "2026-12-04T00:00:00+00:00",
+      "expiryDate": "2026-12-06T00:00:00+00:00",
       "hasCatalog": true
     }
   ]
