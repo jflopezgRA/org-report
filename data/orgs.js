@@ -1,11 +1,11 @@
 window.__ORGS__ = {
   "environment": "demo",
-  "generatedAt": "2026-12-05T08:01:35Z",
+  "generatedAt": "2026-12-06T08:02:01Z",
   "summary": {
     "total": 31,
     "internal": 1,
     "external": 30,
-    "withCatalog": 22
+    "withCatalog": 15
   },
   "organizations": [
     {
@@ -328,7 +328,7 @@ window.__ORGS__ = {
       "contractNumber": "c6cf7b7d150e40c3a889e7f96f81d767",
       "effectiveDate": "2026-12-01T00:00:00+00:00",
       "expiryDate": "2026-12-05T00:00:00+00:00",
-      "hasCatalog": true
+      "hasCatalog": false
     },
     {
       "tenant": "d936b20b-08ac-450b-94ff-ebb22b80d37f",
@@ -342,7 +342,7 @@ window.__ORGS__ = {
       "contractNumber": "efe685d82a1842cabb1faa2e69a1be38",
       "effectiveDate": "2026-12-02T00:00:00+00:00",
       "expiryDate": "2026-12-05T00:00:00+00:00",
-      "hasCatalog": true
+      "hasCatalog": false
     },
     {
       "tenant": "30cb5a4c-582d-42f1-8ad3-60b9dbb8016a",
@@ -356,7 +356,7 @@ window.__ORGS__ = {
       "contractNumber": "2a5701b84297440f8cbdb8fd4637a4fb",
       "effectiveDate": "2026-12-02T00:00:00+00:00",
       "expiryDate": "2026-12-05T00:00:00+00:00",
-      "hasCatalog": true
+      "hasCatalog": false
     },
     {
       "tenant": "066c3132-69f7-4758-88ad-975cb766081d",
@@ -370,7 +370,7 @@ window.__ORGS__ = {
       "contractNumber": "51882374117549d8ac27e64c25ebd584",
       "effectiveDate": "2026-12-02T00:00:00+00:00",
       "expiryDate": "2026-12-05T00:00:00+00:00",
-      "hasCatalog": true
+      "hasCatalog": false
     },
     {
       "tenant": "b7c15d97-be5f-4b63-a65c-0069b6e0a80c",
@@ -384,7 +384,7 @@ window.__ORGS__ = {
       "contractNumber": "6c831cf07a1547a4b1b735c764625a87",
       "effectiveDate": "2026-12-03T00:00:00+00:00",
       "expiryDate": "2026-12-05T00:00:00+00:00",
-      "hasCatalog": true
+      "hasCatalog": false
     },
     {
       "tenant": "6d69ba3b-1bd3-44b8-97d1-38e75680e9ad",
@@ -398,7 +398,7 @@ window.__ORGS__ = {
       "contractNumber": "bc49c95c32cd4418ae788edd2c78a5eb",
       "effectiveDate": "2026-12-03T00:00:00+00:00",
       "expiryDate": "2026-12-05T00:00:00+00:00",
-      "hasCatalog": true
+      "hasCatalog": false
     },
     {
       "tenant": "858d9b1b-70cb-4451-b9d2-12b7b4970400",
@@ -412,7 +412,7 @@ window.__ORGS__ = {
       "contractNumber": "7162d0b136084bf3ab7349e77cfa3914",
       "effectiveDate": "2026-12-03T00:00:00+00:00",
       "expiryDate": "2026-12-05T00:00:00+00:00",
-      "hasCatalog": true
+      "hasCatalog": false
     },
     {
       "tenant": "bf03be66-0e18-4b3d-9a36-6b18ad9eea62",
