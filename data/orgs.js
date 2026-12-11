@@ -1,11 +1,11 @@
 window.__ORGS__ = {
   "environment": "demo",
-  "generatedAt": "2026-12-10T08:02:00Z",
+  "generatedAt": "2026-12-11T08:01:55Z",
   "summary": {
-    "total": 18,
+    "total": 16,
     "internal": 1,
-    "external": 17,
-    "withCatalog": 17
+    "external": 15,
+    "withCatalog": 15
   },
   "organizations": [
     {
@@ -90,20 +90,6 @@ window.__ORGS__ = {
       "contractNumber": "c3fbfe7fcc6d4015b3725812aa7f8473",
       "effectiveDate": "2026-08-18T00:00:00+00:00",
       "expiryDate": "2026-12-31T00:00:00+00:00",
-      "hasCatalog": true
-    },
-    {
-      "tenant": "4e3ee000-9a59-42d6-9731-0b3fbf6e42f3",
-      "region_id": "centralus",
-      "cluster_index": "001",
-      "name": "Demo Organization testing-reset-2",
-      "type": "External",
-      "ownerName": "Owner Demouser",
-      "ownerEmail": "owner.testing-reset-2@demo.com",
-      "ownerDomain": "demo.com",
-      "contractNumber": "e290ae08b67340e5923d64b1a449b2a6",
-      "effectiveDate": "2026-10-13T00:00:00+00:00",
-      "expiryDate": "2027-01-01T00:00:00+00:00",
       "hasCatalog": true
     },
     {
@@ -228,20 +214,6 @@ window.__ORGS__ = {
       "ownerEmail": "owner.testoncourse4@demo.com",
       "ownerDomain": "demo.com",
       "contractNumber": "f165dabd0a8b4fe19d624a9eb7400529",
-      "effectiveDate": "2026-12-09T00:00:00+00:00",
-      "expiryDate": "2026-12-13T00:00:00+00:00",
-      "hasCatalog": true
-    },
-    {
-      "tenant": "285a5710-95ca-46ed-9bec-9fb8584a1b75",
-      "region_id": "centralus",
-      "cluster_index": "001",
-      "name": "Demo Organization TestOnCourse2",
-      "type": "External",
-      "ownerName": "Owner Demouser",
-      "ownerEmail": "owner.testoncourse2@demo.com",
-      "ownerDomain": "demo.com",
-      "contractNumber": "4e53444f7e6140cf981261c1abe04398",
       "effectiveDate": "2026-12-09T00:00:00+00:00",
       "expiryDate": "2026-12-13T00:00:00+00:00",
       "hasCatalog": true
