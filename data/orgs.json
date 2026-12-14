@@ -1,11 +1,11 @@
 {
   "environment": "demo",
-  "generatedAt": "2026-12-13T08:02:34Z",
+  "generatedAt": "2026-12-14T08:01:50Z",
   "summary": {
-    "total": 23,
+    "total": 25,
     "internal": 2,
-    "external": 21,
-    "withCatalog": 14
+    "external": 23,
+    "withCatalog": 12
   },
   "organizations": [
     {
@@ -174,7 +174,7 @@
       "contractNumber": "e6d300302efd4f3bbf629eee331e66fc",
       "effectiveDate": "2026-12-09T00:00:00+00:00",
       "expiryDate": "2026-12-13T00:00:00+00:00",
-      "hasCatalog": true
+      "hasCatalog": false
     },
     {
       "tenant": "2f2fc2dc-262c-41cd-befd-3383e98b259d",
@@ -188,7 +188,7 @@
       "contractNumber": "f165dabd0a8b4fe19d624a9eb7400529",
       "effectiveDate": "2026-12-09T00:00:00+00:00",
       "expiryDate": "2026-12-13T00:00:00+00:00",
-      "hasCatalog": true
+      "hasCatalog": false
     },
     {
       "tenant": "6f2621bd-6aa0-4bdb-8be0-35242972ede9",
@@ -328,6 +328,34 @@
       "contractNumber": "b16bc1cfadd44d6bbbe06fbe8d14b226",
       "effectiveDate": "2026-12-11T00:00:00+00:00",
       "expiryDate": "2026-12-12T00:00:00+00:00",
+      "hasCatalog": false
+    },
+    {
+      "tenant": "48b5ce3d-eaff-49dd-88c6-75b7ca40fe54",
+      "region_id": "centralus",
+      "cluster_index": "001",
+      "name": "inv3 rq4 probe",
+      "type": "External",
+      "ownerName": "engineer_68 Demouser",
+      "ownerEmail": "engineer_68.bugbounty08@demo.com",
+      "ownerDomain": "demo.com",
+      "contractNumber": "2dc9c6017e2841739d51b271fd5b4a3d",
+      "effectiveDate": "2026-12-13T00:00:00+00:00",
+      "expiryDate": "2027-01-12T00:00:00+00:00",
+      "hasCatalog": false
+    },
+    {
+      "tenant": "b8bbec5b-37d9-4bda-ac79-9cfe9d88e157",
+      "region_id": "centralus",
+      "cluster_index": "001",
+      "name": "inv2-lab-01",
+      "type": "External",
+      "ownerName": "engineer_68 Demouser",
+      "ownerEmail": "engineer_68.bugbounty08@demo.com",
+      "ownerDomain": "demo.com",
+      "contractNumber": "17f33d4bf3554bbdb185f23b9546c918",
+      "effectiveDate": "2026-12-13T00:00:00+00:00",
+      "expiryDate": "2026-12-14T00:00:00+00:00",
       "hasCatalog": false
     }
   ]
