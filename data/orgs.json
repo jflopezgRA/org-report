@@ -1,10 +1,10 @@
 {
   "environment": "demo",
-  "generatedAt": "2026-12-19T08:01:20Z",
+  "generatedAt": "2026-12-20T08:01:56Z",
   "summary": {
-    "total": 21,
+    "total": 22,
     "internal": 1,
-    "external": 20,
+    "external": 21,
     "withCatalog": 10
   },
   "organizations": [
@@ -286,7 +286,7 @@
       "contractNumber": "740e2c3a9fa84b6d87e8ca1744daa1f4",
       "effectiveDate": "2026-12-17T00:00:00+00:00",
       "expiryDate": "2026-12-19T00:00:00+00:00",
-      "hasCatalog": true
+      "hasCatalog": false
     },
     {
       "tenant": "c4fbedbd-015b-40e9-bfea-52871e3f45bc",
@@ -300,6 +300,20 @@
       "contractNumber": "c7716f37f4494b74b495a37d489eebc2",
       "effectiveDate": "2026-12-17T00:00:00+00:00",
       "expiryDate": "2026-12-20T00:00:00+00:00",
+      "hasCatalog": true
+    },
+    {
+      "tenant": "39f1c036-060a-45c4-b32e-bedc824bd188",
+      "region_id": "centralus",
+      "cluster_index": "001",
+      "name": "Demo Organization r210657-o1",
+      "type": "External",
+      "ownerName": "Owner Demouser",
+      "ownerEmail": "owner.r210657-o1@demo.com",
+      "ownerDomain": "demo.com",
+      "contractNumber": "1a91f5be0c6348f3a8aa762d574c9ae4",
+      "effectiveDate": "2026-12-19T00:00:00+00:00",
+      "expiryDate": "2026-12-23T00:00:00+00:00",
       "hasCatalog": true
     }
   ]
