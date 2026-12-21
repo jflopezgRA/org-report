@@ -1,11 +1,11 @@
 window.__ORGS__ = {
   "environment": "demo",
-  "generatedAt": "2026-12-20T08:01:56Z",
+  "generatedAt": "2026-12-21T08:01:45Z",
   "summary": {
     "total": 22,
     "internal": 1,
     "external": 21,
-    "withCatalog": 10
+    "withCatalog": 8
   },
   "organizations": [
     {
@@ -272,7 +272,7 @@ window.__ORGS__ = {
       "contractNumber": "25d0b3cdbf8543b191b0a1b30257582b",
       "effectiveDate": "2026-12-17T00:00:00+00:00",
       "expiryDate": "2026-12-20T00:00:00+00:00",
-      "hasCatalog": true
+      "hasCatalog": false
     },
     {
       "tenant": "b9030086-fdc1-4367-9c6a-1bcea02fa3ac",
@@ -300,7 +300,7 @@ window.__ORGS__ = {
       "contractNumber": "c7716f37f4494b74b495a37d489eebc2",
       "effectiveDate": "2026-12-17T00:00:00+00:00",
       "expiryDate": "2026-12-20T00:00:00+00:00",
-      "hasCatalog": true
+      "hasCatalog": false
     },
     {
       "tenant": "39f1c036-060a-45c4-b32e-bedc824bd188",
