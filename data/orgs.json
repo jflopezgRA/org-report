@@ -1,11 +1,11 @@
 {
   "environment": "demo",
-  "generatedAt": "2026-12-22T08:01:17Z",
+  "generatedAt": "2026-12-23T08:01:31Z",
   "summary": {
-    "total": 9,
+    "total": 10,
     "internal": 1,
-    "external": 8,
-    "withCatalog": 8
+    "external": 9,
+    "withCatalog": 10
   },
   "organizations": [
     {
@@ -107,20 +107,6 @@
       "hasCatalog": true
     },
     {
-      "tenant": "637fd7e7-cf60-4610-9c45-f2e925e593cf",
-      "region_id": "centralus",
-      "cluster_index": "001",
-      "name": "Demo Organization r-56688357-o1-563",
-      "type": "External",
-      "ownerName": "Owner Demouser",
-      "ownerEmail": "owner.r-56688357-o1-563@demo.com",
-      "ownerDomain": "demo.com",
-      "contractNumber": "be8c4115b8d04a3482913236cd0056a2",
-      "effectiveDate": "2026-12-15T00:00:00+00:00",
-      "expiryDate": "2026-12-17T00:00:00+00:00",
-      "hasCatalog": false
-    },
-    {
       "tenant": "39f1c036-060a-45c4-b32e-bedc824bd188",
       "region_id": "centralus",
       "cluster_index": "001",
@@ -132,6 +118,34 @@
       "contractNumber": "1a91f5be0c6348f3a8aa762d574c9ae4",
       "effectiveDate": "2026-12-19T00:00:00+00:00",
       "expiryDate": "2026-12-23T00:00:00+00:00",
+      "hasCatalog": true
+    },
+    {
+      "tenant": "1cd9d259-82b8-4168-b6b8-6aa155a80946",
+      "region_id": "centralus",
+      "cluster_index": "001",
+      "name": "Demo Organization TestOncourseDemoDey",
+      "type": "External",
+      "ownerName": "Owner Demouser",
+      "ownerEmail": "owner.testoncoursedemodey@demo.com",
+      "ownerDomain": "demo.com",
+      "contractNumber": "9d5a006c50a64d05b76e53e862270724",
+      "effectiveDate": "2026-12-22T00:00:00+00:00",
+      "expiryDate": "2027-01-02T00:00:00+00:00",
+      "hasCatalog": true
+    },
+    {
+      "tenant": "a5e9a79a-30e8-4de1-a41d-c0cb0cf013ad",
+      "region_id": "centralus",
+      "cluster_index": "001",
+      "name": "Demo Organization r211498-o1",
+      "type": "External",
+      "ownerName": "Owner Demouser",
+      "ownerEmail": "owner.r211498-o1@demo.com",
+      "ownerDomain": "demo.com",
+      "contractNumber": "17c812cc36bc4140ae6a0e1de4688aee",
+      "effectiveDate": "2026-12-23T00:00:00+00:00",
+      "expiryDate": "2026-12-25T00:00:00+00:00",
       "hasCatalog": true
     }
   ]
