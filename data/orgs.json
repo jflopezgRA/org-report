@@ -1,27 +1,13 @@
 {
   "environment": "demo",
-  "generatedAt": "2026-12-23T08:01:31Z",
+  "generatedAt": "2026-12-24T08:01:27Z",
   "summary": {
-    "total": 10,
-    "internal": 1,
-    "external": 9,
-    "withCatalog": 10
+    "total": 6,
+    "internal": 0,
+    "external": 6,
+    "withCatalog": 6
   },
   "organizations": [
-    {
-      "tenant": "8a743a95-59ea-4f50-a067-921dcc535740",
-      "region_id": "centralus",
-      "cluster_index": "001",
-      "name": "monitoring-hub",
-      "type": "External",
-      "ownerName": "Keyser Söze",
-      "ownerEmail": "deisycarolina.ossa@rockwellautomation.com",
-      "ownerDomain": "rockwellautomation.com",
-      "contractNumber": "b81be2c1909a454b9a69a558b23ad5d8",
-      "effectiveDate": "2026-08-03T00:00:00+00:00",
-      "expiryDate": "2027-08-03T00:00:00+00:00",
-      "hasCatalog": true
-    },
     {
       "tenant": "f492fcc8-759a-45cb-866b-bf589d55a234",
       "region_id": "centralus",
@@ -48,20 +34,6 @@
       "contractNumber": "968199c7967f40a4b03d860f884086f8",
       "effectiveDate": "2026-07-06T00:00:00+00:00",
       "expiryDate": "2027-06-30T00:00:00+00:00",
-      "hasCatalog": true
-    },
-    {
-      "tenant": "68b9c20f-0e4d-40a9-828a-f0d364675801",
-      "region_id": "centralus",
-      "cluster_index": "001",
-      "name": "TenantFTRA Test",
-      "type": "Internal",
-      "ownerName": "Deisy Carolina Ossa",
-      "ownerEmail": "deisycarolina.ossa@rockwellautomation.com",
-      "ownerDomain": "rockwellautomation.com",
-      "contractNumber": "94ce942eb06f48849948fcd24dde970f",
-      "effectiveDate": "2026-07-09T00:00:00+00:00",
-      "expiryDate": "2027-07-09T00:00:00+00:00",
       "hasCatalog": true
     },
     {
@@ -93,48 +65,6 @@
       "hasCatalog": true
     },
     {
-      "tenant": "6f2621bd-6aa0-4bdb-8be0-35242972ede9",
-      "region_id": "centralus",
-      "cluster_index": "001",
-      "name": "Demo Organization r210644-o1",
-      "type": "External",
-      "ownerName": "Owner Demouser",
-      "ownerEmail": "owner.r210644-o1@demo.com",
-      "ownerDomain": "demo.com",
-      "contractNumber": "bb6de9532b684af482e99b416ec20119",
-      "effectiveDate": "2026-12-10T00:00:00+00:00",
-      "expiryDate": "2026-12-25T00:00:00+00:00",
-      "hasCatalog": true
-    },
-    {
-      "tenant": "39f1c036-060a-45c4-b32e-bedc824bd188",
-      "region_id": "centralus",
-      "cluster_index": "001",
-      "name": "Demo Organization r210657-o1",
-      "type": "External",
-      "ownerName": "Owner Demouser",
-      "ownerEmail": "owner.r210657-o1@demo.com",
-      "ownerDomain": "demo.com",
-      "contractNumber": "1a91f5be0c6348f3a8aa762d574c9ae4",
-      "effectiveDate": "2026-12-19T00:00:00+00:00",
-      "expiryDate": "2026-12-23T00:00:00+00:00",
-      "hasCatalog": true
-    },
-    {
-      "tenant": "1cd9d259-82b8-4168-b6b8-6aa155a80946",
-      "region_id": "centralus",
-      "cluster_index": "001",
-      "name": "Demo Organization TestOncourseDemoDey",
-      "type": "External",
-      "ownerName": "Owner Demouser",
-      "ownerEmail": "owner.testoncoursedemodey@demo.com",
-      "ownerDomain": "demo.com",
-      "contractNumber": "9d5a006c50a64d05b76e53e862270724",
-      "effectiveDate": "2026-12-22T00:00:00+00:00",
-      "expiryDate": "2027-01-02T00:00:00+00:00",
-      "hasCatalog": true
-    },
-    {
       "tenant": "a5e9a79a-30e8-4de1-a41d-c0cb0cf013ad",
       "region_id": "centralus",
       "cluster_index": "001",
@@ -146,6 +76,20 @@
       "contractNumber": "17c812cc36bc4140ae6a0e1de4688aee",
       "effectiveDate": "2026-12-23T00:00:00+00:00",
       "expiryDate": "2026-12-25T00:00:00+00:00",
+      "hasCatalog": true
+    },
+    {
+      "tenant": "6bf321d3-ea5a-4eb6-807a-d122d83269d4",
+      "region_id": "centralus",
+      "cluster_index": "001",
+      "name": "Demo Organization PerfTestE10cea0f0c6b",
+      "type": "External",
+      "ownerName": "Owner Demouser",
+      "ownerEmail": "owner.perfteste10cea0f0c6b@demo.com",
+      "ownerDomain": "demo.com",
+      "contractNumber": "8549b12129404721a92174daaf0f9e73",
+      "effectiveDate": "2026-12-24T00:00:00+00:00",
+      "expiryDate": "2026-12-31T00:00:00+00:00",
       "hasCatalog": true
     }
   ]
