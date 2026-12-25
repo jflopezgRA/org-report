@@ -1,11 +1,11 @@
 window.__ORGS__ = {
   "environment": "demo",
-  "generatedAt": "2026-12-24T08:01:27Z",
+  "generatedAt": "2026-12-25T08:01:56Z",
   "summary": {
-    "total": 6,
+    "total": 12,
     "internal": 0,
-    "external": 6,
-    "withCatalog": 6
+    "external": 12,
+    "withCatalog": 12
   },
   "organizations": [
     {
@@ -79,17 +79,101 @@ window.__ORGS__ = {
       "hasCatalog": true
     },
     {
-      "tenant": "6bf321d3-ea5a-4eb6-807a-d122d83269d4",
+      "tenant": "e50c021c-36da-4f6b-bc9e-cc45e3f0d9b3",
       "region_id": "centralus",
       "cluster_index": "001",
-      "name": "Demo Organization PerfTestE10cea0f0c6b",
+      "name": "Demo Organization r211600-o1",
       "type": "External",
       "ownerName": "Owner Demouser",
-      "ownerEmail": "owner.perfteste10cea0f0c6b@demo.com",
+      "ownerEmail": "owner.r211600-o1@demo.com",
       "ownerDomain": "demo.com",
-      "contractNumber": "8549b12129404721a92174daaf0f9e73",
+      "contractNumber": "02e6f5b5f35846c2b5528f385420788d",
+      "effectiveDate": "2026-12-24T00:00:00+00:00",
+      "expiryDate": "2026-12-27T00:00:00+00:00",
+      "hasCatalog": true
+    },
+    {
+      "tenant": "de3b0d82-ae58-469d-9266-5d98c5b71172",
+      "region_id": "centralus",
+      "cluster_index": "001",
+      "name": "Demo Organization PerfTestE12ecd811746",
+      "type": "External",
+      "ownerName": "Owner Demouser",
+      "ownerEmail": "owner.perfteste12ecd811746@demo.com",
+      "ownerDomain": "demo.com",
+      "contractNumber": "82393cad38264701a693340b14aed0a1",
       "effectiveDate": "2026-12-24T00:00:00+00:00",
       "expiryDate": "2026-12-31T00:00:00+00:00",
+      "hasCatalog": true
+    },
+    {
+      "tenant": "9effc943-4e85-4426-aa5d-0962749689dc",
+      "region_id": "centralus",
+      "cluster_index": "001",
+      "name": "Demo Organization PerfTestE14e29dd8ad5",
+      "type": "External",
+      "ownerName": "Owner Demouser",
+      "ownerEmail": "owner.perfteste14e29dd8ad5@demo.com",
+      "ownerDomain": "demo.com",
+      "contractNumber": "19277509bfb54a4ea100dde890269c10",
+      "effectiveDate": "2026-12-24T00:00:00+00:00",
+      "expiryDate": "2026-12-31T00:00:00+00:00",
+      "hasCatalog": true
+    },
+    {
+      "tenant": "c8bc7c41-048b-4f8d-90e7-fdf35cf6d0d2",
+      "region_id": "centralus",
+      "cluster_index": "001",
+      "name": "Demo Organization PerfTestE151450b1ab3",
+      "type": "External",
+      "ownerName": "Owner Demouser",
+      "ownerEmail": "owner.perfteste151450b1ab3@demo.com",
+      "ownerDomain": "demo.com",
+      "contractNumber": "b9248a98ac0949ce9907c852af8464ce",
+      "effectiveDate": "2026-12-25T00:00:00+00:00",
+      "expiryDate": "2027-01-01T00:00:00+00:00",
+      "hasCatalog": true
+    },
+    {
+      "tenant": "d566c4b7-378e-4259-95ee-8302ec9d02fe",
+      "region_id": "centralus",
+      "cluster_index": "001",
+      "name": "Demo Organization PerfTestE15a00164eba",
+      "type": "External",
+      "ownerName": "Owner Demouser",
+      "ownerEmail": "owner.perfteste15a00164eba@demo.com",
+      "ownerDomain": "demo.com",
+      "contractNumber": "ed2568d0186546a09aea3bf08eb8217e",
+      "effectiveDate": "2026-12-25T00:00:00+00:00",
+      "expiryDate": "2027-01-01T00:00:00+00:00",
+      "hasCatalog": true
+    },
+    {
+      "tenant": "5664e98d-e942-44d5-8841-69896a7cc2df",
+      "region_id": "centralus",
+      "cluster_index": "001",
+      "name": "Demo Organization PerfTestE2c1dc5dcf2d",
+      "type": "External",
+      "ownerName": "Owner Demouser",
+      "ownerEmail": "owner.perfteste2c1dc5dcf2d@demo.com",
+      "ownerDomain": "demo.com",
+      "contractNumber": "410d0b3b3c9d4c6a9498c7b95683b7b6",
+      "effectiveDate": "2026-12-25T00:00:00+00:00",
+      "expiryDate": "2027-01-01T00:00:00+00:00",
+      "hasCatalog": true
+    },
+    {
+      "tenant": "79b8a34a-afe0-4b12-ad97-dad5793c27dd",
+      "region_id": "centralus",
+      "cluster_index": "001",
+      "name": "Demo Organization PerfTestE20a6c07264d",
+      "type": "External",
+      "ownerName": "Owner Demouser",
+      "ownerEmail": "owner.perfteste20a6c07264d@demo.com",
+      "ownerDomain": "demo.com",
+      "contractNumber": "a58b7d4abac3435caa3f859a997e5471",
+      "effectiveDate": "2026-12-25T00:00:00+00:00",
+      "expiryDate": "2027-01-01T00:00:00+00:00",
       "hasCatalog": true
     }
   ]
