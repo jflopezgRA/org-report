@@ -1,11 +1,11 @@
 {
   "environment": "demo",
-  "generatedAt": "2027-01-01T08:01:40Z",
+  "generatedAt": "2027-01-02T08:01:38Z",
   "summary": {
     "total": 9,
     "internal": 0,
     "external": 9,
-    "withCatalog": 3
+    "withCatalog": 2
   },
   "organizations": [
     {
@@ -118,7 +118,7 @@
       "contractNumber": "ea83702eb9f14b5fb031ef7895c58a01",
       "effectiveDate": "2026-12-31T00:00:00+00:00",
       "expiryDate": "2027-01-01T00:00:00+00:00",
-      "hasCatalog": true
+      "hasCatalog": false
     },
     {
       "tenant": "d9c34f2c-4d2d-498c-98da-2803c51d8d9a",
